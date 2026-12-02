@@ -14,7 +14,7 @@ Versi Alat
 
 | Python | 3.14.5 |
 
-| Provider AWS | Belum diinisialisasi |
+| Provider AWS |  6.74.0  |
 
 | Checkov | Belum diinstal |
 
@@ -23,4 +23,6 @@ Versi Alat
 | KICS | Belum diinstal |
 
 | Runner | ubuntu-latest |
+
+
 
